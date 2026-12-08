@@ -1,0 +1,36 @@
+@use '../../../styles/validation-theme.scss' as vt;
+
+.sub-pre-qual-report {
+  background-color: vt.$vd-neutral-50;
+  padding-bottom: 80px;
+
+  &--tables {
+    margin: vt.$vd-container-margin-x;
+
+    > :not(:last-child) {
+      margin-bottom: 80px;
+    }
+
+    h4 {
+      @include vt.vd-subheading-01();
+      margin-bottom: 1.25rem;
+    }
+  }
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 0;
+}
+
+.counts-warning {
+  margin: vt.$vd-container-margin-x;
+  padding: 1rem 1.25rem;
+  border: 1px solid vt.$vd-warning-800;
+  border-left-width: 4px;
+  border-radius: 4px;
+  background-color: #fff8e6;
+  color: #704b12;
+}

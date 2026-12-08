@@ -1,0 +1,21 @@
+@use '../../../../styles/core.scss';
+
+.tenant-facility-task-input {
+    width: 75%;
+}
+
+.scheduled-reports-container {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  gap: 10px; /* Add some space between dropdowns */
+  margin-top: 10px
+}
+
+// Sits under the last picker, styled like the measure definition form's form-level error.
+.reports-error {
+  margin-top: -6px;
+  color: #d32f2f;
+  font-size: 14px;
+}
+
+

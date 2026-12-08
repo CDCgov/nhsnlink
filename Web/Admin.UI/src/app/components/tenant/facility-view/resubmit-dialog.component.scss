@@ -1,0 +1,8 @@
+// The bypass label wraps to several lines, so pin the box to its first line instead of the middle.
+mat-checkbox ::ng-deep .mdc-form-field {
+  align-items: flex-start;
+}
+
+mat-checkbox ::ng-deep .mdc-form-field > label {
+  padding-top: 8px;
+}

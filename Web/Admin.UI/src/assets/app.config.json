@@ -1,0 +1,13 @@
+{
+  "production": false,
+  "allowAlphaNumericFacilityId": true,
+  "authRequired": true,
+  "baseApiUrl": "/api",
+  "oauth2": {
+    "enabled": false,
+    "scope": "openid profile email",
+    "responseType": "code"
+  },
+  "grafanaUrl": "",
+  "kafkaUrl": ""
+}
